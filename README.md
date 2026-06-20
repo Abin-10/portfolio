@@ -1,27 +1,15 @@
-# Personal Portfolio
+# Portfolio Website
 
-A modern responsive personal portfolio built using HTML, CSS, and JavaScript.
+A responsive personal portfolio built with HTML, CSS, and JavaScript.
 
 ## Features
 
-- Responsive Design
-- Smooth Scrolling
-- Modern White UI
-- Skills Section
-- Project Cards
-- Contact Section
-- Scroll-to-Top Button
+- Responsive layout
+- Dark/Light mode toggle
+- Smooth animations
+- Projects showcase
+- Contact section
 
-## Technologies Used
+## Run locally
 
-- HTML5
-- CSS3
-- JavaScript
-
-## Live Demo
-
-(Add GitHub Pages URL here)
-
-## Author
-
-Abin Saji
+Open `index.html` using Live Server.
